@@ -110,13 +110,6 @@ Software Engineer with **4+ years** of designing **backend, AI and data systems*
 | 📈 | Backend & AI Developer, Quantitative Systems | Damavand Capital | 2024 – 2025 |
 | 🔐 | Backend Developer | GeekVPN (3,000+ customers) | 2022 – 2024 |
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iman-Sharei&theme=github_dark" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iman-Sharei&theme=github_dark" alt="Top languages" />
-</p>
-
 <p align="center">
   <i>⭐ If one of my projects helps you, a star is always appreciated.</i>
 </p>
